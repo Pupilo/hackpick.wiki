@@ -1,8 +1,4 @@
-Welcome to the hackpick wiki!
+# Welcome to the hackpick wiki!
 
-### Dependencias
-#Enable-SSH<br>
-`systemctl enable ssh.socket`
-
-#Packages<br>
-`apt-get install -y gcc python3 python3-dialog python3-rpi.gpio`
+Hackpick e uma interface desenvolvida sobre o raspberry pi zero com o objetivo de agregar ferramentas de ataques USB.<br>
+Seu objetivo e agregar ferramentas de forma pratica para testes.
